@@ -8,7 +8,7 @@
 *.url
 *.rsuser
 *.suo
-*.user
+#*.user
 *.userosscache
 *.sln.docstates
 
